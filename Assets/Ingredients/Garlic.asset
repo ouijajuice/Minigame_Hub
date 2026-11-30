@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30b40bfe1f154824bbbc0f1e4b7bd07a, type: 3}
+  m_Name: Garlic
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  id: garlic
+  displayName: Rotten Garlic
+  description: 'A rotting garlic bulb. '
+  icon: {fileID: 21300000, guid: a7b9b776d4d215046944b349b43fe1e5, type: 3}
+  prefab: {fileID: 6893049855861661562, guid: 122b68599eca4984fa8263f516d995dc, type: 3}
