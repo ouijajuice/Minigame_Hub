@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -34,4 +35,17 @@ public class Basket_Minigame : MonoBehaviour
         //Debug.Log($"Move Input: {moveInput}, Move Direction: {moveDirection}");
         characterController.Move(moveDirection * basketSpeed * Time.deltaTime);
     }
+
+    public void InstantiateRandomPrefab(GameObject[] prefabs, Vector3 spawnPosition, Quaternion rotation)
+    {
+        if (prefabs.Length == 0)
+        {
+            Debug.LogWarning("No prefabs provided for instantiation.");
+            return;
+        }
+        int randomIndex = Random.Range(0, prefabs.Length);
+        GameObject selectedPrefab = prefabs[randomIndex];
+        Instantiate(selectedPrefab, spawnPosition, rotation);
+    }
+
 }

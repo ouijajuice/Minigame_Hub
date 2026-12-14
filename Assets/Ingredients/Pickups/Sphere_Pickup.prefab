@@ -12,8 +12,9 @@ GameObject:
   - component: {fileID: 1670314046582048057}
   - component: {fileID: 7625753129830176554}
   - component: {fileID: 8556787555183076497}
+  - component: {fileID: -5201024839032419814}
   m_Layer: 0
-  m_Name: Ingredient_Sphere
+  m_Name: Sphere_Pickup
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -112,3 +113,17 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-5201024839032419814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7999830251520816286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35a365a70a7f9654c8fbc1c842c5639f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientPickup
+  ingredient: {fileID: 11400000, guid: b79c67fd9309d7343a27ae7f28118675, type: 2}
+  amount: 1
